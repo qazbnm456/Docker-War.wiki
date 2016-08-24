@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 * Git
 * Docker, Compose, and Rancher Compose
 
