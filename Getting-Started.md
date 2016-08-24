@@ -27,4 +27,4 @@
 1. When you enter the comtainer at the first time, you can type `$ rake db:migrate:seeds database:convert_to_utf8mb4` to change database settings.
 2. Config file of **letsencrypt** is located at **config/config.sh**. You can tune it by yourself :)
 
-Next: [Deploy with Rancher](https://github.com/qazbnm456/Docker-War/wiki/Deploy-with-Rancher)
+Next: [[Deploy with Rancher]]
