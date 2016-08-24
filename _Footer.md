@@ -1,1 +1,1 @@
-[[Home]] | [[The Basics]] | [[Best Practices]] | [[Using Redis]] | [[Error Handling]] | [[Advanced Options]] | [Problems?](Problems-and-Troubleshooting)
+[[Home]] | [[Getting Started]] | [[Deploy-with-Rancher]] | [Problems?](Problems-and-Troubleshooting)
